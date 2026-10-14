@@ -1,9 +1,9 @@
 # 👋 Hi, I’m Juma Salim
 
-💻 **Full Stack Developer** | Java & Spring Boot | React | Python  
+💻 **Full Stack Developer** | Java & Spring Boot | React | NextJs  
 🌐 **Frontend:** HTML | CSS | JS  
 🗄️ **Databases:** MySQL | PostgreSQL | Database Administration  
-📊 **Certified Data Scientist** | 🌐 **Network Engineer**  
+ **Cybersecurity** | 🌐 **Network Engineer**  
 
 🚀 I build scalable web apps, optimize databases, and turn ideas into real solutions. 
 ---

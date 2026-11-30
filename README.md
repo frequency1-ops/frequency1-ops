@@ -34,4 +34,4 @@ I build scalable web apps, optimize databases, and turn ideas into real solution
 
 ---
 
-*“Learning is an endless journey.”*
+*“Learning is a fun an endless journey.”*

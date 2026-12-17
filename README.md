@@ -1,13 +1,8 @@
 # Hi!!! Juma Salim here
-
-**Full Stack Developer**
-
-**Backend** Java & Spring Boot 
-
-**Frontend:** HTML | CSS | JS  | React | NextJs  
-
-**Databases:** MySQL | PostgreSQL | Database Administration  
-
+**Full Stack Developer**\
+**Backend** Java & Spring Boot\
+**Frontend:** HTML | CSS | JS  | React | NextJs\
+**Databases:** MySQL | PostgreSQL | Database Administration\
 **Network Administrator**/**System Administrator**  
 
 I build scalable web apps, optimize databases, and turn ideas into real solutions. 

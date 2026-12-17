@@ -1,10 +1,10 @@
 # Hi, Juma Salim here
 
 **Full Stack Developer**
-**Backend** Java & Spring Boot | React | NextJs  
-**Frontend:** HTML | CSS | JS  
+**Backend** Java & Spring Boot 
+**Frontend:** HTML | CSS | JS  | React | NextJs  
 **Databases:** MySQL | PostgreSQL | Database Administration  
-**Network Administrator**  
+**Network Administrator**/**System Administrator**  
 
 I build scalable web apps, optimize databases, and turn ideas into real solutions. 
 ---
@@ -35,4 +35,4 @@ I build scalable web apps, optimize databases, and turn ideas into real solution
 
 ---
 
-*“Learning is a fun an endless journey.”*
+*“Learning is a fun endless journey.”*
